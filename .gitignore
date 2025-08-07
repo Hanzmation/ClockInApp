@@ -1,0 +1,27 @@
+# Build artifacts (PyInstaller)
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# User data files (shouldn't be in repo)
+config.json
+dist/attendance_records.xlsx
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Development files
+test_*.py
+debug_*.py
